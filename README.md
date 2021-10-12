@@ -16,3 +16,5 @@ Quickstart:
 Notes:
 - Tests run against http://localhost:3000 (auto-started via Playwright webServer).
 - Mock UI exposes accessible selectors (labels, roles, data-test attributes).
+
+- Added login flow and profile page.
