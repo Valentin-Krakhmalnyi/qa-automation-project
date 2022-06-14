@@ -18,3 +18,5 @@ Notes:
 - Mock UI exposes accessible selectors (labels, roles, data-test attributes).
 
 - Added login flow and profile page.
+
+- Added search page and API.
