@@ -20,3 +20,5 @@ Notes:
 - Added login flow and profile page.
 
 - Added search page and API.
+
+- Added checkout flow and order endpoint.
