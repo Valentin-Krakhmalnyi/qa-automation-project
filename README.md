@@ -22,3 +22,5 @@ Notes:
 - Added search page and API.
 
 - Added checkout flow and order endpoint.
+
+- CI: enabled JUnit and HTML reporters.
