@@ -24,3 +24,5 @@ Notes:
 - Added checkout flow and order endpoint.
 
 - CI: enabled JUnit and HTML reporters.
+
+- Service client: typed wrapper for local API calls.
