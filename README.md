@@ -26,3 +26,9 @@ Notes:
 - CI: enabled JUnit and HTML reporters.
 
 - Service client: typed wrapper for local API calls.
+
+## Notes on BASE_URL
+
+By default, tests target the local mock server at http://localhost:3000.
+You can override BASE_URL via .env or environment variables. The Playwright `webServer` will
+auto-start the Express app using `node server/mockServer.js`.
