@@ -1,5 +1,28 @@
-node_modules
-playwright-report
-test-results
+# Dependencies
+node_modules/
+
+# Playwright artifacts
+playwright-report/
+test-results/
+trace/
+*.zip        # traces
+*.mp4        # videos
+*.png        # screenshots
+
+# Logs
 *.log
+
+# Environment files
 .env
+.env.*
+!.env.example
+*.local
+
+# OS-specific junk
+.DS_Store
+Thumbs.db
+
+# Editor / IDE settings
+.idea/
+.vscode/
+*.swp

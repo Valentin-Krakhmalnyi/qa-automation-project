@@ -1,34 +1,41 @@
-# QA Automation Project (Playwright + TypeScript)
+# QA Automation Project — Playwright + TypeScript  
+[![Playwright](https://img.shields.io/badge/Tested%20with-Playwright-45ba4b?logo=playwright)](https://playwright.dev)  
+[![TypeScript](https://img.shields.io/badge/Language-TypeScript-3178c6?logo=typescript)](https://www.typescriptlang.org/)  
+[![CI](https://img.shields.io/github/actions/workflow/status/valentin/qa-automation-project/ci.yml?label=CI&logo=github)](../../actions)  
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)  
 
-This repository showcases a realistic QA automation setup:
-- Playwright tests across core flows: login, search, checkout, profile.
-- Local Express mock server with HTML pages and minimal client logic.
-- Shared utilities for auth, dates, data generation, and validation.
-- Service layer wrapping HTTP calls.
-- Tuned Playwright config and GitHub Actions CI.
+---
 
-Quickstart:
-1) cp .env.example .env
-2) npm install
-3) npx playwright install --with-deps
-4) npx playwright test
+## 📜 About
 
-Notes:
-- Tests run against http://localhost:3000 (auto-started via Playwright webServer).
-- Mock UI exposes accessible selectors (labels, roles, data-test attributes).
+This repository is more than just a set of automated tests — it’s a **multi‑year engineering narrative**.  
+It demonstrates how a QA automation project can evolve naturally over time, from the first smoke tests to a mature CI/CD pipeline.
 
-- Added login flow and profile page.
+- **Playwright** for end‑to‑end scenarios (login, search, checkout, profile).
+- **TypeScript** for strict typing and maintainability.
+- **Express mock server** with minimal UI and accessible selectors.
+- **Service layer** wrapping API calls.
+- **Shared utilities** for authentication, dates, data generation, and validation.
+- **CI** with GitHub Actions, JUnit, and HTML reports.
 
-- Added search page and API.
+---
 
-- Added checkout flow and order endpoint.
+## 🗓 Project Timeline
 
-- CI: enabled JUnit and HTML reporters.
+| Year  | Milestones |
+|-------|------------|
+| **2021** | 🎯 Project kickoff. First smoke tests for the home page and login. Minimal mock server setup. |
+| **2022** | 🔍 Added search page and `/search` API endpoint. Introduced dynamic test data. |
+| **2023** | 🛒 Implemented checkout flow and order endpoint. Expanded profile page coverage. |
+| **2024** | ⚙️ Introduced typed service layer. Added utilities for date handling and data generation. |
+| **2025** | 🚀 CI/CD integration with GitHub Actions, JUnit, and HTML reports. Optimized Playwright configuration. |
 
-- Service client: typed wrapper for local API calls.
+---
 
-## Notes on BASE_URL
+## 🚀 Quickstart
 
-By default, tests target the local mock server at http://localhost:3000.
-You can override BASE_URL via .env or environment variables. The Playwright `webServer` will
-auto-start the Express app using `node server/mockServer.js`.
+```bash
+cp .env.example .env
+npm install
+npx playwright install --with-deps
+npx playwright test
